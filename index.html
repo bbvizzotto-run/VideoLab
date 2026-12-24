@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VideoLab: codificação de vídeo</title>
+<meta name="description" content="Aulas interativas e laboratórios de codificação de vídeo para rodar no navegador. Prof. Bruno B. Vizzotto, UNIPAMPA Campus Alegrete.">
+<meta property="og:title" content="VideoLab">
+<meta property="og:description" content="Aulas interativas e laboratórios de codificação de vídeo para rodar no navegador.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://bbvizzotto-run.github.io/VideoLab/assets/capas/aulas/02.webp">
+<meta name="theme-color" content="#1a2f98">
+<link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fontes/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/videolab.css">
+</head>
+<body>
+<div class="fundo" id="fundo" aria-hidden="true"><canvas width="1280" height="720"></canvas></div>
+<header class="topo" data-grupo>
+  <a class="marca" href="#/" aria-label="VideoLab, início"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M0 0h15v15H0zM17 0h7v7h-7zM17 17h15v15H17zM0 17h7v7H0zM8.500 25.500H15V32H8.500zM0 25.500h6.500V32H0zM8.500 17H15v6.500H8.500z"/><path fill="#ff7a5f" d="M25.500 0H32v6.500h-6.500zM17 8.500h6.500V15H17zM25.500 8.500H32V15h-6.500z"/></svg>VideoLab</a>
+  <nav aria-label="Principal">
+    <a href="#/">Aulas</a><a href="#/laboratorios">Laboratórios</a><a href="#/busca">Busca</a><a href="#/sobre">Sobre</a>
+  </nav>
+  <time id="hora"></time>
+</header>
+<main class="palco" id="palco"></main>
+<noscript><p style="padding:40px">O VideoLab precisa de JavaScript para montar o menu. As aulas também abrem direto pela pasta conteudo/aulas do repositório.</p></noscript>
+<script src="dados/catalogo.js"></script>
+<script src="assets/js/progresso.js"></script>
+<script src="assets/js/fundo.js"></script>
+<script src="assets/js/launcher.js"></script>
+</body>
+</html>

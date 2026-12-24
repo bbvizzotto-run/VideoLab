@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o com os dados abaixo. / If you use this material, please cite it using the metadata below."
+type: software
+title: "VideoLab: aulas interativas e laboratórios de codificação de vídeo"
+abstract: >-
+  Aulas interativas e laboratórios de codificação de vídeo que rodam no
+  navegador, sem instalação e sem servidor. São 18 aulas e 100 laboratórios, em
+  português e em inglês, dos fundamentos do vídeo digital à decisão de modo,
+  com H.264, HEVC, VVC, AV1, AV2 e codecs neurais. Os roteiros partem das
+  videoaulas "Princípios de Codificação de Vídeo", de professores da
+  Universidade Federal de Pelotas (UFPel), creditadas em cada aula.
+  Interactive lessons and labs on video coding that run in the browser, in
+  Portuguese and English.
+authors:
+  - family-names: "Vizzotto"
+    given-names: "Bruno B."
+    affiliation: "Universidade Federal do Pampa (UNIPAMPA), Campus Alegrete"
+    orcid: "https://orcid.org/0009-0002-2911-9972"
+version: "1.0.0"
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/bbvizzotto-run/VideoLab"
+url: "https://bbvizzotto-run.github.io/VideoLab/"
+keywords:
+  - codificação de vídeo
+  - video coding
+  - TV digital
+  - H.264
+  - HEVC
+  - VVC
+  - AV1
+  - neural video compression
+  - ensino
+  - open educational resources

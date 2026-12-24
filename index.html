@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VideoLab: codificação de vídeo</title>
 <meta name="description" content="Aulas interativas e laboratórios de codificação de vídeo para rodar no navegador. Prof. Bruno B. Vizzotto, UNIPAMPA Campus Alegrete.">
+<link rel="alternate" hreflang="pt-BR" href="https://bbvizzotto-run.github.io/VideoLab/?lang=pt">
+<link rel="alternate" hreflang="en" href="https://bbvizzotto-run.github.io/VideoLab/?lang=en">
 <meta property="og:title" content="VideoLab">
 <meta property="og:description" content="Aulas interativas e laboratórios de codificação de vídeo para rodar no navegador.">
 <meta property="og:type" content="website">
@@ -17,15 +19,18 @@
 <body>
 <div class="fundo" id="fundo" aria-hidden="true"><canvas width="1280" height="720"></canvas></div>
 <header class="topo" data-grupo>
-  <a class="marca" href="#/" aria-label="VideoLab, início"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M0 0h15v15H0zM17 0h7v7h-7zM17 17h15v15H17zM0 17h7v7H0zM8.500 25.500H15V32H8.500zM0 25.500h6.500V32H0zM8.500 17H15v6.500H8.500z"/><path fill="#ff7a5f" d="M25.500 0H32v6.500h-6.500zM17 8.500h6.500V15H17zM25.500 8.500H32V15h-6.500z"/></svg>VideoLab</a>
-  <nav aria-label="Principal">
-    <a href="#/">Aulas</a><a href="#/laboratorios">Laboratórios</a><a href="#/busca">Busca</a><a href="#/sobre">Sobre</a>
+  <a class="marca" href="#/" aria-label="VideoLab, início" data-en-label="VideoLab, home"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M0 0h15v15H0zM17 0h7v7h-7zM17 17h15v15H17zM0 17h7v7H0zM8.500 25.500H15V32H8.500zM0 25.500h6.500V32H0zM8.500 17H15v6.500H8.500z"/><path fill="#ff7a5f" d="M25.500 0H32v6.500h-6.500zM17 8.500h6.500V15H17zM25.500 8.500H32V15h-6.500z"/></svg>VideoLab</a>
+  <nav aria-label="Principal" data-en-label="Main">
+    <a href="#/" data-en="Lessons">Aulas</a><a href="#/laboratorios" data-en="Labs">Laboratórios</a><a href="#/busca" data-en="Search">Busca</a><a href="#/sobre" data-en="About">Sobre</a>
   </nav>
+  <a class="lang" id="lang" href="?lang=en" hreflang="en" lang="en">English</a>
   <time id="hora"></time>
 </header>
 <main class="palco" id="palco"></main>
-<noscript><p style="padding:40px">O VideoLab precisa de JavaScript para montar o menu. As aulas também abrem direto pela pasta conteudo/aulas do repositório.</p></noscript>
+<noscript><p style="padding:40px">O VideoLab precisa de JavaScript para montar o menu. As aulas também abrem direto pela pasta conteudo/aulas do repositório.<br>VideoLab needs JavaScript to build its menu.</p></noscript>
 <script src="dados/catalogo.js"></script>
+<script src="dados/catalogo.en.js"></script>
+<script src="assets/js/idioma.js"></script>
 <script src="assets/js/progresso.js"></script>
 <script src="assets/js/fundo.js"></script>
 <script src="assets/js/launcher.js"></script>

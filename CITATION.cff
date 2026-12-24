@@ -18,6 +18,7 @@ authors:
     orcid: "https://orcid.org/0009-0002-2911-9972"
 version: "1.0.0"
 date-released: "2026-12-24"
+doi: "10.5281/zenodo.25601352"
 license: MIT
 repository-code: "https://github.com/bbvizzotto-run/VideoLab"
 url: "https://bbvizzotto-run.github.io/VideoLab/"

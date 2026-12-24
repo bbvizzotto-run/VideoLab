@@ -1,5 +1,7 @@
 # VideoLab
 
+[![DOI](https://zenodo.org/badge/github/1509975013.svg)](https://doi.org/10.5281/zenodo.25601352)
+
 [English version](README.en.md)
 
 Aulas interativas e laboratórios de codificação de vídeo, reunidos em um launcher no estilo de TV. Roda no navegador, sem instalação e sem servidor.

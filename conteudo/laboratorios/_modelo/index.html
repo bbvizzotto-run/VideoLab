@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nome do laboratório</title>
+<!-- Modelo: copie esta pasta, troque o nome dela e edite este arquivo. As cores e a fonte são as das aulas. -->
+<style>
+@font-face{font-family:Barlow;font-weight:400;src:url(../../../assets/fontes/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;src:url(../../../assets/fontes/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;src:url(../../../assets/fontes/barlow-semi-condensed-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121317);--ink:light-dark(#16181d,#ebecef);--dim:light-dark(#565c66,#a8aeb9);--line:light-dark(#d5d8de,#353943);--red:light-dark(#cf2f12,#ff7a5f)}
+*{box-sizing:border-box}
+body{margin:0;padding:clamp(24px,4vw,56px) max(5vw,16px);background:var(--bg);color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif}
+main{max-width:1160px;margin:auto;display:grid;gap:20px}
+h1{font:700 clamp(32px,4.6vw,50px)/1.08 "Barlow Semi Condensed",Barlow,sans-serif;margin:0}
+p{margin:0;max-width:68ch}
+label{display:grid;gap:4px;font-weight:600;max-width:520px}
+input[type=range]{width:100%;height:44px;accent-color:var(--red)}
+canvas{width:100%;height:auto;border:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Nome do laboratório</h1>
+  <p>Diga em uma ou duas frases o que o aluno deve fazer e o que vai observar.</p>
+  <label><span>Passo de quantização: <span id="valor">32</span></span><input id="passo" type="range" min="1" max="128" value="32"></label>
+  <canvas id="tela" width="1160" height="240" role="img" aria-label="Degradê quantizado"></canvas>
+</main>
+<script>
+const passo = document.getElementById('passo'), cx = document.getElementById('tela').getContext('2d');
+function desenhar() {
+  const q = +passo.value; document.getElementById('valor').textContent = q;
+  for (let x = 0; x < 1160; x++) {
+    const v = Math.min(255, Math.round(x / 1159 * 255 / q) * q);
+    cx.fillStyle = `rgb(${v},${v},${v})`; cx.fillRect(x, 0, 1, 240);
+  }
+}
+passo.addEventListener('input', desenhar); desenhar();
+</script>
+</body>
+</html>
